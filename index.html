@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hand Under Ball Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Menu screen -->
+  <div id="menuOverlay">
+    <h1>🏀 Hand Under Ball Game</h1>
+    <div class="menu-section">
+      <label for="levelSelect">Difficulty: </label>
+      <select id="levelSelect">
+        <option value="easy">Easy (1 ball)</option>
+        <option value="medium">Medium (2 balls)</option>
+        <option value="hard">Hard (3 balls)</option>
+        <option value="insane">Insane (4 balls)</option>
+      </select>
+    </div>
+    <button id="startBtn">🚀 Start Game</button>
+    <button id="showHSBtnMenu">🏆 Highscores</button>
+  </div>
+
+  <!-- Score and timer displays -->
+  <div id="scoreDisplay">Score: 0</div>
+  <div id="timerDisplay" style="display:none;">Time: 60s</div>
+  <div id="comboDisplay">Combo x2!</div>
+  <div id="powerUpDisplay">Slow Motion Active!</div>
+
+  <!-- Controls/buttons -->
+  <div id="controls" style="display:none;">
+    <button id="levelBtn">Level: Easy</button>
+    <button id="pauseBtn">⏸️ Pause</button>
+    <button id="highscoreBtn">🏆 Highscore</button>
+    <button id="quitBtn">❌ Quit</button>
+  </div>
+  <div id="info" style="display:none;">
+    🎯 Move your cursor left↔right under the ball(s) without touching them.<br>
+    🌟 Score increases on each crossing. Chain crossings for combo bonuses!<br>
+    💫 Collect power-ups for special effects!
+  </div>
+  
+  <!-- Highscore modal -->
+  <div id="highscoreModal">
+    <h2>🏆 Top 10 High Scores</h2>
+    <ul id="highscoreList"></ul>
+    <button class="close">Close</button>
+  </div>
+  
+  <!-- Canvas for game -->
+  <canvas id="gameCanvas"></canvas>
+  
+  <!-- Overlay for Game Over / Quit -->
+  <div id="gameOverOverlay"></div>
+  
+  <!-- Pause Overlay -->
+  <div id="pauseOverlay">⏸️ PAUSED</div>
+
+  <!-- Modular JavaScript Files -->
+  <script src="audio.js"></script>
+  <script src="particle-system.js"></script>
+  <script src="powerup-system.js"></script>
+  <script src="physics.js"></script>
+  <script src="scoring.js"></script>
+  <script src="game-logic.js"></script>
+  <script src="rendering.js"></script>
+  <script src="ui.js"></script>
+  <script src="event-handlers.js"></script>
+  <script src="game-loop.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
