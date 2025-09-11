@@ -1,3 +1,5 @@
+Link to game: https://ed-will20.github.io/Game_UnderTheBall/
+
 An updated version of my initial under_the_ball game (repo)
 New Features
 a. better styling; added colors to the background and the ball
